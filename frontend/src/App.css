@@ -1,0 +1,46 @@
+/* src/App.css */
+
+/* Flip-анимация */
+.perspective {
+  perspective: 1000px;
+}
+
+.transform-style-preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+/* Общие стили страницы */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background-color: #f0f4f8;
+  scroll-behavior: smooth;
+}
+
+/* Навигационные ссылки */
+nav a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  padding: 8px;
+  border-radius: 4px;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+nav a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: translateX(4px);
+}
+
+/* Для плавности переходов */
+.transition-transform {
+  transition: transform 0.7s ease;
+}

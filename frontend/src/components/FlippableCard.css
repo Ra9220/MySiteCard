@@ -1,0 +1,57 @@
+.card-container {
+  perspective: 1000px;
+  width: 100%;
+  max-width: 500px;
+  margin: 40px auto;
+}
+
+.card {
+  width: 100%;
+  height: 300px;
+  position: relative;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+  cursor: pointer;
+}
+
+.card.flipped {
+  transform: rotateY(180deg);
+}
+
+.card-side {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 20px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.card-front {
+  background: linear-gradient(135deg, #5b32f1, #00cfff);
+  color: white;
+}
+
+.card-front h3 {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.card-front button {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.card-back {
+  background-color: white;
+  transform: rotateY(180deg);
+}
